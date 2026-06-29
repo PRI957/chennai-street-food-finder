@@ -1,0 +1,78 @@
+.popular-foods {
+  padding: 70px 80px;
+}
+
+.popular-foods h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 34px;
+  margin-bottom: 40px;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+/* ==========================
+   Tablet (1024px)
+========================== */
+
+@media (max-width:1024px){
+
+.popular-foods{
+    padding:60px 40px;
+}
+
+.popular-foods h2{
+    text-align:center;
+    font-size:30px;
+}
+
+.food-grid{
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+}
+/* ==========================
+   Tablet (768px)
+========================== */
+
+@media (max-width:768px){
+
+.popular-foods{
+    padding:50px 20px;
+}
+
+.popular-foods h2{
+    font-size:28px;
+    text-align:center;
+}
+
+.food-grid{
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+}
+/* ==========================
+   Mobile (480px)
+========================== */
+
+@media (max-width:480px){
+
+.popular-foods{
+    padding:40px 15px;
+}
+
+.popular-foods h2{
+    font-size:24px;
+    text-align:center;
+}
+
+.food-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+}

@@ -1,0 +1,174 @@
+.map-section{
+    padding: 70px 80px;
+}
+.map-container{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+.map-left img{
+    width:100%;
+    height:550px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+.map-left h2{
+    margin-bottom: 25px;
+    font-family: "Poppins", sans-serif;
+}
+.map-left h3{
+    margin-bottom: 20px;
+}
+.map-right{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.map-right h2{
+    font-family: "Poppins", sans-serif;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+.map-right p{
+    color: #666;
+    margin-bottom: 20px;
+}
+.location-card{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:8px;
+
+    background:white;
+    padding:18px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    transition:.3s;
+    cursor:pointer;
+}
+
+.location-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+.location-card img{
+    width:80px;
+    height:80px;
+    border-radius:12px;
+    object-fit:cover;
+}
+.route-btn{
+    margin-top:10px;
+    background:#ff6b35;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+/* ==========================
+   Tablet (1024px)
+========================== */
+
+@media (max-width:1024px){
+
+.map-section{
+    padding:60px 40px;
+}
+
+.map-container{
+    grid-template-columns:1.5fr 1fr;
+    gap:25px;
+}
+
+.map-left img{
+    height:450px;
+}
+
+.map-left h2{
+    font-size:30px;
+}
+
+}
+/* ==========================
+   Tablet (768px)
+========================== */
+
+@media (max-width:768px){
+
+.map-section{
+    padding:50px 20px;
+}
+
+.map-container{
+    grid-template-columns:1fr;
+}
+
+.map-left h2{
+    text-align:center;
+    font-size:28px;
+}
+
+.map-left img{
+    height:350px;
+}
+
+.map-right{
+    margin-top:25px;
+}
+
+.map-right h3,
+.map-right p{
+    text-align:center;
+}
+
+.location-card{
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    gap:10px;
+}
+
+}
+/* ==========================
+   Mobile (480px)
+========================== */
+
+@media (max-width:480px){
+
+.map-section{
+    padding:40px 15px;
+}
+
+.map-left h2{
+    font-size:24px;
+}
+
+.map-left img{
+    height:250px;
+}
+
+.map-right h3{
+    font-size:20px;
+}
+
+.map-right p{
+    font-size:14px;
+}
+
+.location-card{
+    padding:18px;
+}
+
+.location-card h4{
+    font-size:18px;
+}
+
+.location-card p{
+    font-size:14px;
+    margin:0;
+}
+
+}

@@ -1,0 +1,155 @@
+.testimonials{
+    padding:80px;
+    text-align:center;
+}
+
+.testimonials h2{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.testimonials p{
+    color:#666;
+}
+
+.testimonial-grid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.testimonial-card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-8px);
+}
+
+.avatar{
+    width:70px;
+    height:70px;
+    background:#ff6b35;
+    color:white;
+    font-size:28px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+.stars{
+    margin-top:20px;
+    color:#f7b500;
+}
+/* ==========================
+   Tablet (1024px)
+========================== */
+
+@media (max-width:1024px){
+
+.testimonials{
+    padding:60px 40px;
+}
+
+.testimonials h2{
+    font-size:34px;
+}
+
+.testimonial-grid{
+    gap:20px;
+}
+
+.testimonial-card{
+    padding:30px;
+}
+
+}
+/* ==========================
+   Tablet (768px)
+========================== */
+
+@media (max-width:768px){
+
+.testimonials{
+    padding:50px 20px;
+}
+
+.testimonials h2{
+    font-size:30px;
+}
+
+.testimonials > p{
+    font-size:16px;
+}
+
+.testimonial-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+.testimonial-card{
+    padding:25px;
+}
+
+.avatar{
+    width:60px;
+    height:60px;
+    font-size:24px;
+}
+
+}
+/* ==========================
+   Mobile (480px)
+========================== */
+
+@media (max-width:480px){
+
+.testimonials{
+    padding:40px 15px;
+}
+
+.testimonials h2{
+    font-size:24px;
+    line-height:1.4;
+}
+
+.testimonials > p{
+    font-size:14px;
+}
+
+.testimonial-card{
+    padding:20px;
+}
+
+.testimonial-card h3{
+    font-size:18px;
+}
+
+.testimonial-card span{
+    font-size:14px;
+}
+
+.testimonial-card p{
+    font-size:15px;
+    line-height:1.6;
+}
+
+.avatar{
+    width:55px;
+    height:55px;
+    font-size:22px;
+}
+
+.stars{
+    font-size:18px;
+}
+
+}

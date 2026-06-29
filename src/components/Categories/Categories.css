@@ -1,0 +1,126 @@
+.categories{
+    padding: 70px 80px;
+}
+.categories h2{
+    font-family: "Poppins", sans-serif;
+    font-size: 34px;
+    margin-bottom: 40px;
+}
+.category-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.category-card{
+    width: 130px;
+    height: 130px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    transition: .3s;
+}
+.category-card:hover{
+    background: #ff6b3f;
+    color: white;
+    transform: translateY(-8px);
+}
+.category-card:hover .icon{
+    color: white;
+}
+.icon{
+    font-size: 34px;
+    color: #ff6b3f;
+    margin-bottom: 15px;
+}
+.category-card p{
+    font-weight: 600;
+    text-align: center;
+}
+/*Tablet (1024px)*/
+
+@media (max-width:1024px){
+
+.categories{
+    padding:60px 40px;
+}
+
+.categories h2{
+    text-align:center;
+    font-size:30px;
+}
+
+.category-container{
+    justify-content:center;
+    gap:25px;
+}
+
+}
+/*Tablet (768px)*/
+
+@media (max-width:768px){
+
+.categories{
+    padding:50px 20px;
+}
+
+.categories h2{
+    font-size:28px;
+    text-align:center;
+}
+
+.category-container{
+    justify-content:center;
+    gap:20px;
+}
+
+.category-card{
+    width:120px;
+    height:120px;
+}
+
+.icon{
+    font-size:30px;
+}
+
+}
+/*Mobile (480px)*/
+
+@media (max-width:480px){
+
+.categories{
+    padding:40px 15px;
+}
+
+.categories h2{
+    font-size:24px;
+}
+
+.category-container{
+    justify-content:center;
+    gap:15px;
+}
+
+.category-card{
+    width:100px;
+    height:100px;
+    border-radius:16px;
+}
+
+.icon{
+    font-size:26px;
+    margin-bottom:10px;
+}
+
+.category-card p{
+    font-size:14px;
+}
+
+}
