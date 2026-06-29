@@ -8,6 +8,7 @@ import MapSection from "./components/MapSection/MapSection";
 import FeaturedStall from "./components/FeaturedStall/FeaturedStall";
 import Testimonials from "./components/Testimonials/Testimonials";
 import Footer from "./components/Footer/Footer";
+import "./App.css";
 
 function App() {
 

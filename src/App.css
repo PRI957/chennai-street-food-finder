@@ -1,2 +1,30 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
+html,
+body,
+#root{
+  width: 100%;
+  overflow-x: hidden;
+}
 
+body{
+  font-family: "Poppins", sans-serif;
+  background: #f8f9fa;
+}
+
+img{
+  max-width: 100%;
+  display: block;
+}
+
+button{
+  font-family: inherit;
+}
+
+input{
+  font-family: inherit;
+}
