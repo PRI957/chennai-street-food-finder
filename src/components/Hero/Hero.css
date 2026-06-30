@@ -29,7 +29,8 @@
     margin-top: 30px;
 }
 .search-box input{
-    min-width: 320px;
+    width: 100%;
+    min-width: 0;
     flex: 1;
     padding: 16px;
     border: 1px solid #ddd;
